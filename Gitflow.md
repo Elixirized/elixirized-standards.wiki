@@ -1,5 +1,6 @@
-make a pre-production environment (account on fly.io)
-for testing
+make a pre-production environment (account on fly.io) for testing
+A separate account for production
+
 
 use GitLab flow
 
