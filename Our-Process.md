@@ -25,4 +25,10 @@ The daily standup is an Agile practice intended to reduce the amount of time dev
 Elixirized teams are fully remote, and spread across several time zones, so we are using Basecamp's "Automatic Check-ins" functionality to conduct asynchronous check-ins with each other.
 
 # Collaboration
-On the rare occasion that spontaneous collaboration (via Discord or using Basecamp's persistent chat feature called "Campfire") isn't enough, we schedule Discord voice/video calls.
+On the rare occasions that spontaneous collaboration (via Discord or using Basecamp's persistent chat feature called "Campfire") isn't enough, we schedule Discord voice/video calls.
+
+### Discord vs. Basecamp "Message Board" vs. Basecamp "Campfire"?
+
+We are currently using **Discord** channel(s) (for each project) for our primary (day-to-day) collaboration.
+
+For the Mindery project, for example, we have a few things in Basecamp's Message Board, but nearly all our collaboration is in Discord (unfortunately, not always in the correct channel, because we are messy humans). As our team grows, we will need to be a bit more consistent to keep our sanity.
