@@ -16,7 +16,7 @@ Some additional/clarifying text _**may**_ follow (in the card), but the whole id
 
 # Standups
 
-The daily standup is an Agile practice intended to reduce the amount of time developers spend in meetings. It's called "standup" because it is frequently conducted with team members standing in a circle; they stand because that discourages long meetings. Core standup goals are to acknowledge accomplishments, share short-term plans, and resolve any blockers to continuing progress. Ideally, each participant spends < 1 minute.
+The daily (for most teams) standup is an Agile practice intended to reduce the amount of time developers spend in meetings. It's called "standup" because it is frequently conducted with team members standing in a circle; they stand because that discourages long meetings. Core standup goals are to acknowledge accomplishments, share short-term plans, and resolve any blockers to continuing progress. Ideally, each participant spends < 1 minute.
 
 ### Standup Content
 
