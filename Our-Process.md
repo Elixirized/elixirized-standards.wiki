@@ -1,4 +1,4 @@
-We are modeling a lightweight "real" Agile process that combines the practices of **User Stories** and **Daily Standups**.
+We are modeling a lightweight (but real) Agile process that combines the practices of **User Stories** and **Daily Standups**.
 
 We are using the Basecamp project management system (by 37 Signals, one of the earliest SaaS teams) to create, prioritize and manage our user stories and capture our daily standup activities.
 
